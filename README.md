@@ -30,20 +30,11 @@
 <details>
 <summary><strong>📁 Projects</strong></summary>
 
-#### 🚧 In Progress 
-
-- <sub>[ai employment](https://github.com/ttalkkag/ai-employment)</sub>
-- <sub>[ai onboarding](https://github.com/ttalkkag/ai-onboarding)</sub>
-- <sub>[ai infra test](https://github.com/ttalkkag/ai-infra-test)</sub>
-- <sub>[ai qa](https://github.com/ttalkkag/ai-qa)</sub>
-- <sub>[question bank](https://github.com/ttalkkag/question-bank)</sub>
-
 #### 🛠 Maintained
 
-- <sub>[base](https://github.com/kimchanhyung98/base)</sub>
-- <sub>[dotfiles](https://github.com/kimchanhyung98/dotfiles)</sub>
-- <sub>[laravel docs](https://github.com/letsescape/laravel-docs)</sub>
-- <sub>[openusage](https://github.com/kimchanhyung98/openusage)</sub>
-- <sub>[turtlemeck](https://github.com/kimchanhyung98/turtlemeck)</sub>
+- [base](https://github.com/kimchanhyung98/base) : Repository template
+- [dotfiles](https://github.com/kimchanhyung98/dotfiles) : My dotfiles
+- [laravel docs](https://github.com/letsescape/laravel-docs) : Laravel Korean documentation 
+- [openusage](https://github.com/kimchanhyung98/openusage) : Tracking AI subscription
 
 </details>
